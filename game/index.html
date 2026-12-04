@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal &amp; Pollen — a word-breeding garden game</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main id="stage">
+  <header>
+    <div class="title-block">
+      <h1>PETAL &amp; POLLEN</h1>
+      <p>a word-breeding garden game — plant words, cross-pollinate them, press the album</p>
+    </div>
+    <nav class="top-buttons">
+      <button type="button" id="btn-howto" class="btn">? How to play</button>
+      <button type="button" id="btn-sound" class="btn">♪ Sound on</button>
+      <button type="button" id="btn-restart" class="btn">↻ Restart</button>
+    </nav>
+  </header>
+
+  <section id="garden-wrap">
+    <div id="garden"></div>
+    <div id="bibi-bubble"><span class="bibi-name">Bibi the bee</span><span id="bibi-text"></span></div>
+  </section>
+
+  <section id="status"></section>
+
+  <section id="album-row"><span class="album-label">Pressed album</span><span id="album-strip"></span></section>
+
+  <section id="compose">
+    <div id="composed"></div>
+    <p id="preview"></p>
+    <p id="rack-label"></p>
+    <div id="rack"></div>
+    <div class="action-buttons">
+      <button type="button" id="btn-plant" class="btn btn-primary">Plant word</button>
+      <button type="button" id="btn-cross" class="btn btn-cross">Cross-pollinate</button>
+      <button type="button" id="btn-clear" class="btn">Clear</button>
+      <button type="button" id="btn-shuffle" class="btn">Shuffle</button>
+      <button type="button" id="btn-hint" class="btn">Hint</button>
+      <button type="button" id="btn-swap" class="btn">Swap rack (−4 tiles)</button>
+    </div>
+    <p class="controls-hint">Click tiles or type · Backspace undo · Enter plant / grow hybrid · Esc clear · click a flower to cross it</p>
+  </section>
+</main>
+
+<div id="howto-overlay" class="overlay"><div id="howto-panel" class="panel"></div></div>
+<div id="end-overlay" class="overlay"><div id="end-panel" class="panel"></div></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
